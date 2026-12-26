@@ -7,19 +7,19 @@
 
 ## 내려받기
 
-**[HangulEditor-1.1.dmg](https://github.com/ssizzkim/hangul-editor/releases/download/v1.1/HangulEditor-1.1.dmg)** (53.7 MB)
+**[HangulEditor-1.1.1.dmg](https://github.com/ssizzkim/hangul-editor/releases/download/v1.1.1/HangulEditor-1.1.1.dmg)** (47.9 MB)
 
 | 항목 | 내용 |
 | --- | --- |
 | 운영체제 | macOS 14 이상 |
 | Mac | Apple 실리콘과 인텔 모두 |
-| SHA-256 | `bb0d4ba4ed901885a04446a9108081a376ec7e274cc6530412d117b6c00134d1` |
+| SHA-256 | `3c1de4f021a9708e563a18b4a9f2ef31cbf25c74122784e6464ad343939076d0` |
 
-지난 판을 포함한 모든 판은 [릴리스](https://github.com/ssizzkim/hangul-editor/releases)에 있습니다.
+판마다 바뀐 점은 [릴리스](https://github.com/ssizzkim/hangul-editor/releases)에 적습니다. 1.1 설치 파일은 남이 만든 예제 문서가 함께 들어 있어서 내렸습니다. 기능은 1.1.1과 같습니다.
 
 ## 설치
 
-1. 내려받은 `HangulEditor-1.1.dmg`를 두 번 눌러 엽니다.
+1. 내려받은 `HangulEditor-1.1.1.dmg`를 두 번 눌러 엽니다.
 2. 열린 창에서 한글편집기를 Applications 폴더 위로 끌어 놓습니다.
 3. 응용 프로그램 폴더에서 한글편집기를 엽니다.
 4. macOS가 열기를 막으면 [시스템 설정 > 개인정보 보호 및 보안]을 열고 아래쪽의 ‘그래도 열기’를 누릅니다. Apple 공증을 받지 않은 개인 제작 앱이라 뜨는 안내이며, 처음 한 번만 하면 됩니다.
